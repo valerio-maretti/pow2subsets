@@ -9,6 +9,7 @@ from __future__ import annotations
 import operator
 import os
 from collections.abc import Iterable, Iterator
+from importlib.metadata import version
 from typing import Any, Literal, Union
 
 import numpy as np
@@ -20,7 +21,7 @@ __all__ = [
     "min_cardinality_subset", "max_cardinality_subset", "sample", "is_complete",
 ]
 
-__version__ = "0.1.0.dev0"
+__version__ = version("pow2subsets")
 
 _U64_MAX = 2**64 - 1
 _MAX_WEIGHT = 2**62
